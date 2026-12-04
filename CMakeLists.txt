@@ -51,7 +51,7 @@ FetchContent_MakeAvailable(json)
 
 FetchContent_Declare(WsDispatcher
   GIT_REPOSITORY https://github.com/lazarr1/ws-dispatcher.git
-  GIT_TAG v1.0.2
+  GIT_TAG v1.0.3
 )
 
 FetchContent_MakeAvailable(WsDispatcher)
